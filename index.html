@@ -2,13 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Kabir M. Sheikh</title>
-<meta name="claude:search" content="Personal portfolio website for Kabir M. Sheikh, a Rotman Commerce student working in paid media and marketing analytics in Toronto. Visitors land on a full-screen name page, choose a section or slide sideways through his story as stops on a streetcar line, and can read his experience, three projects, youth work and background, then email him or open his LinkedIn. Black page with white lettering and transit red and yellow accents and an illustrated Toronto skyline at night. Also a resume site or recruiter page.">
+<title>Kabir M. Sheikh’s Portfolio</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Kabir M. Sheikh builds marketing dashboards and reporting. Case studies in paid media, analytics and community work. Toronto.">
-<meta property="og:title" content="Kabir M. Sheikh | Paid media and marketing analytics">
-<meta property="og:description" content="Case studies in paid media, analytics and community work.">
+<meta name="description" content="Paid media, marketing analytics and community work in Toronto. See my experience, projects and story.">
+<meta property="og:title" content="Kabir M. Sheikh’s Portfolio">
+<meta property="og:description" content="Paid media, marketing analytics and community work in Toronto.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://kabirmsheikh.github.io/">
+<meta property="og:image" content="https://kabirmsheikh.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kabir M. Sheikh’s portfolio, styled as a Toronto subway station">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0a'/%3E%3Cpath d='M9 7v18M22 7L10 17l13 8' stroke='%23ff5a4d' stroke-width='4' fill='none'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -411,7 +416,7 @@ const show=()=>{
   if(v){
     views.forEach(x=>x.hidden=x!==v);
     up.setAttribute('href',v.classList.contains('case')?'#work':'#top');
-    document.title=v.dataset.title?v.dataset.title+' | Kabir M. Sheikh':'Kabir M. Sheikh';
+    document.title=v.dataset.title?v.dataset.title+' | Kabir M. Sheikh':'Kabir M. Sheikh’s Portfolio';
   }
   if(el===v||el.id==='top'){scrollTo(0,0);v.querySelector('h1[tabindex]')?.focus({preventScroll:true})}
   else if(el.classList.contains('stop')){
